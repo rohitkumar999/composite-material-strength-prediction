@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Composite Material Strength Dashboard</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --panel: #fffaf3;
+      --ink: #1f2933;
+      --accent: #c2410c;
+      --border: #e8dccb;
+    }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(135deg, #f4f1ea, #efe4d2);
+      color: var(--ink);
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+    .hero {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      box-shadow: 0 14px 30px rgba(86, 63, 43, 0.08);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2.2rem;
+    }
+    .summary {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+    .metric {
+      background: white;
+      border-radius: 16px;
+      padding: 16px;
+      border: 1px solid var(--border);
+    }
+    .metric strong {
+      display: block;
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 18px;
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    th, td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    th {
+      background: #f7ede1;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+      box-shadow: 0 10px 24px rgba(86, 63, 43, 0.08);
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.1rem;
+    }
+    img {
+      width: 100%;
+      border-radius: 12px;
+      display: block;
+      background: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Composite Material Strength Prediction Dashboard</h1>
+      <p>This dashboard is generated automatically every time the project runs.</p>
+      <div class="summary">
+        <div class="metric"><strong>Dataset Rows</strong>10015</div>
+        <div class="metric"><strong>Best Model</strong>Gradient Boosting</div>
+        <div class="metric"><strong>Sample Prediction</strong>3434.18 MPa</div>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Model</th>
+            <th>MAE</th>
+            <th>RMSE</th>
+            <th>R2</th>
+            <th>CV R2 Mean</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Gradient Boosting</td><td>49.43</td><td>72.77</td><td>0.9871</td><td>0.9886</td></tr><tr><td>Random Forest</td><td>61.55</td><td>87.89</td><td>0.9812</td><td>0.9812</td></tr><tr><td>Linear Regression</td><td>102.97</td><td>151.85</td><td>0.9439</td><td>0.9473</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="grid">
+      
+            <section class="card">
+              <h2>Actual Vs Predicted</h2>
+              <img src="actual_vs_predicted.png" alt="Actual Vs Predicted">
+            </section>
+            
+            <section class="card">
+              <h2>Category Strength Comparison</h2>
+              <img src="category_strength_comparison.png" alt="Category Strength Comparison">
+            </section>
+            
+            <section class="card">
+              <h2>Correlation Heatmap</h2>
+              <img src="correlation_heatmap.png" alt="Correlation Heatmap">
+            </section>
+            
+            <section class="card">
+              <h2>Feature Importance</h2>
+              <img src="feature_importance.png" alt="Feature Importance">
+            </section>
+            
+            <section class="card">
+              <h2>Model Comparison</h2>
+              <img src="model_comparison.png" alt="Model Comparison">
+            </section>
+            
+            <section class="card">
+              <h2>Numeric Relationships</h2>
+              <img src="numeric_relationships.png" alt="Numeric Relationships">
+            </section>
+            
+            <section class="card">
+              <h2>Residual Plot</h2>
+              <img src="residual_plot.png" alt="Residual Plot">
+            </section>
+            
+            <section class="card">
+              <h2>Strength Distribution</h2>
+              <img src="strength_distribution.png" alt="Strength Distribution">
+            </section>
+            
+    </section>
+  </div>
+</body>
+</html>

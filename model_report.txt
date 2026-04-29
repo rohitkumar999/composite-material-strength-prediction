@@ -1,0 +1,35 @@
+Composite Material Strength Prediction Report
+=============================================
+Dataset rows after cleaning: 10015
+Dataset columns: 11
+
+Model comparison summary:
+       model_name        mae       rmse       r2  cv_r2_mean
+Linear Regression 100.965146 146.612888 0.946482    0.946065
+    Random Forest 171.641060 221.870433 0.877437    0.869636
+    Decision Tree 222.741461 289.388765 0.791492    0.779872
+Gradient Boosting 221.799012 293.952317 0.784864    0.778518
+
+Best model: Random Forest
+Train/Test Split: 60% train / 40% test
+R2 Score: 0.8774
+RMSE: 221.8704
+Accuracy-Like Score (100 - MAPE): 88.6438%
+Sample prediction for a Carbon/Epoxy composite: 3446.91 MPa
+Top error cases saved to: top_prediction_errors.csv
+
+Saved graphs:
+- actual_vs_predicted.png
+- category_strength_comparison.png
+- correlation_heatmap.png
+- error_by_fiber_type.png
+- error_by_resin_type.png
+- feature_importance.png
+- learning_curve.png
+- model_comparison.png
+- numeric_relationships.png
+- prediction_error_band.png
+- project_summary.png
+- residual_distribution.png
+- residual_plot.png
+- strength_distribution.png

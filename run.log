@@ -1,0 +1,46 @@
+/Users/rohitkumar/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/3n/zlkjpnnn4252k8q6g775gw040000gn/T/matplotlib-3amr2u9a because there was an issue with the default path (/Users/rohitkumar/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Matplotlib is building the font cache; this may take a moment.
+First 5 Rows of Dataset:
+  fiber_type   resin_type  ...  void_content_pct  tensile_strength_mpa
+0     Aramid     Phenolic  ...              1.84                1839.8
+1      Glass     Phenolic  ...              3.00                 641.8
+2     Carbon    Polyester  ...              1.80                1394.6
+3     Carbon     Phenolic  ...              2.36                1983.4
+4     Basalt  Vinyl Ester  ...              1.85                1163.5
+
+[5 rows x 8 columns]
+
+Dataset Information:
+<class 'pandas.DataFrame'>
+RangeIndex: 10015 entries, 0 to 10014
+Data columns (total 8 columns):
+ #   Column                 Non-Null Count  Dtype  
+---  ------                 --------------  -----  
+ 0   fiber_type             10015 non-null  str    
+ 1   resin_type             10015 non-null  str    
+ 2   density_g_cm3          10015 non-null  float64
+ 3   layer_count            10015 non-null  int64  
+ 4   curing_temperature_c   10015 non-null  float64
+ 5   fiber_volume_fraction  10015 non-null  float64
+ 6   void_content_pct       10015 non-null  float64
+ 7   tensile_strength_mpa   10015 non-null  float64
+dtypes: float64(5), int64(1), str(2)
+memory usage: 626.1 KB
+None
+
+Missing Values:
+fiber_type               0
+resin_type               0
+density_g_cm3            0
+layer_count              0
+curing_temperature_c     0
+fiber_volume_fraction    0
+void_content_pct         0
+tensile_strength_mpa     0
+dtype: int64
+
+Model Performance:
+Mean Absolute Error: 67.00691562656017
+Mean Squared Error: 9459.09234251822
+R2 Score: 0.9769879511171415
